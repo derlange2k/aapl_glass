@@ -1,0 +1,74 @@
+<menudetailedepg x="0" y="0" width="100%" height="100%">
+    <detailheader>
+        <area x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.2008 - 0.5" width="{areawidth}*0.8604 - 0.5" height="22%" layer="5">
+            <drawrectangle condition="{channellogoexists}" x="{areawidth}*0.855 + {areaheight}*0.34*0.2 - 1 - 0.5" y="{areaheight}*0.06 - 0.5" width="{areawidth}*0.13 - 2*{areaheight}*0.34*0.2 + 2.999 - 0.5" height="{areaheight}*0.34 - 0.5" color="{logotile}" />
+            <drawrectangle condition="{channellogoexists}" x="{areawidth}*0.855 - 0.5" y="{areaheight}*0.06 + {areaheight}*0.34*0.2 - 1 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34 - 2*{areaheight}*0.34*0.2 + 2.999 - 0.5" color="{logotile}" />
+            <drawrectangle condition="{channellogoexists}" x="{areawidth}*0.855 + {areawidth}*0.13 - {areaheight}*0.34*0.2 + 0.999 - 0.5" y="{areaheight}*0.06 + {areaheight}*0.34*0.2 - 1 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34 - 2*{areaheight}*0.34*0.2 + 2.999 - 0.5" color="{logotile}" />
+            <drawellipse condition="{channellogoexists}" x="{areawidth}*0.855 - 0.5" y="{areaheight}*0.06 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34*0.2 - 0.5" color="{logotile}" quadrant="2" />
+            <drawellipse condition="{channellogoexists}" x="{areawidth}*0.855 + {areawidth}*0.13 - {areaheight}*0.34*0.2 + 0.999 - 0.5" y="{areaheight}*0.06 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34*0.2 - 0.5" color="{logotile}" quadrant="1" />
+            <drawellipse condition="{channellogoexists}" x="{areawidth}*0.855 - 0.5" y="{areaheight}*0.06 + {areaheight}*0.34 - {areaheight}*0.34*0.2 + 0.999 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34*0.2 - 0.5" color="{logotile}" quadrant="3" />
+            <drawellipse condition="{channellogoexists}" x="{areawidth}*0.855 + {areawidth}*0.13 - {areaheight}*0.34*0.2 + 0.999 - 0.5" y="{areaheight}*0.06 + {areaheight}*0.34 - {areaheight}*0.34*0.2 + 0.999 - 0.5" width="{areaheight}*0.34*0.2 - 0.5" height="{areaheight}*0.34*0.2 - 0.5" color="{logotile}" quadrant="4" />
+        </area>
+        <area x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.2008 - 0.5" width="{areawidth}*0.8604 - 0.5" height="22%" layer="6">
+            <drawimage condition="{posteravailable} ++ {showdetailposter}" imagetype="image" path="{posterpath}" x="0" y="0" width="{areaheight}*0.667 - 0.5" height="{areaheight} - 0.5" />
+            <drawimage condition="{channellogoexists}" imagetype="channellogo" path="{channelid}" x="{areawidth}*0.855 + {areawidth}*0.13*0.07 - 0.5" y="{areaheight}*0.06 + {areaheight}*0.34*0.1 - 0.5" width="{areawidth}*0.13*0.86 - 0.5" height="{areaheight}*0.34*0.8 - 0.5" />
+            <drawtext x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.04 - 0.5" width="0 + {areawidth}*0.83 - {posteravailable}*{showdetailposter}*{areaheight}*0.72" font="{semibold}" fontsize="{areaheight}*0.21 - 0.5" color="{label}" text="{title}" />
+            <drawtext x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.3 - 0.5" width="0 + {areawidth}*0.83 - {posteravailable}*{showdetailposter}*{areaheight}*0.72" font="{italic}" fontsize="{areaheight}*0.14 - 0.5" color="{label2}" text="{shorttext}" />
+            <drawtext x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.5 - 0.5" width="0 + {areawidth} - {posteravailable}*{showdetailposter}*{areaheight}*0.72" font="{regular}" fontsize="{areaheight}*0.125 - 0.5" color="{label2}" text="{day} {date}  ·  {start} – {stop}  ·  {duration} {tr(min)}" />
+            <drawtext x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.67 - 0.5" width="0 + {areawidth} - {posteravailable}*{showdetailposter}*{areaheight}*0.72" font="{light}" fontsize="{areaheight}*0.12 - 0.5" color="{label3}" text="{channelnumber}  {channelname}" />
+            <drawellipse condition="{running} ++ gt({duration},0)" x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.88 - 0.5" width="{areaheight}*0.035/2 - 0.5" height="{areaheight}*0.035 - 0.5" color="{track}" quadrant="7" />
+            <drawellipse condition="{running} ++ gt({duration},0)" x="0 + {posteravailable}*{showdetailposter}*{areaheight}*0.72 + {areawidth}*0.3 - {areaheight}*0.035/2 + 0.999" y="{areaheight}*0.88 - 0.5" width="{areaheight}*0.035/2 - 0.5" height="{areaheight}*0.035 - 0.5" color="{track}" quadrant="5" />
+            <drawrectangle condition="{running} ++ gt({duration},0)" x="0 + {posteravailable}*{showdetailposter}*{areaheight}*0.72 + {areaheight}*0.035/2 - 2" y="{areaheight}*0.88 - 0.5" width="{areawidth}*0.3 - {areaheight}*0.035 + 4.999 - 0.5" height="{areaheight}*0.035 - 0.5" color="{track}" />
+            <drawellipse condition="{running} ++ gt({duration},0) ++ gt({elapsed},0)" x="{posteravailable}*{showdetailposter}*{areaheight}*0.72" y="{areaheight}*0.88 - 0.5" width="{areaheight}*0.035/2 - 0.5" height="{areaheight}*0.035 - 0.5" color="{fill}" quadrant="7" />
+            <drawellipse condition="{running} ++ gt({duration},0) ++ gt({elapsed},0)" x="0 + {posteravailable}*{showdetailposter}*{areaheight}*0.72 + {elapsed}/{duration}*{areawidth}*0.3 - {elapsed}/{duration}*{areaheight}*0.035 + {areaheight}*0.035/2 + 0.999" y="{areaheight}*0.88 - 0.5" width="{areaheight}*0.035/2 - 0.5" height="{areaheight}*0.035 - 0.5" color="{fill}" quadrant="5" />
+            <drawrectangle condition="{running} ++ gt({duration},0) ++ gt({elapsed},0)" x="0 + {posteravailable}*{showdetailposter}*{areaheight}*0.72 + {areaheight}*0.035/2 - 2" y="{areaheight}*0.88 - 0.5" width="0 + {elapsed}/{duration}*{areawidth}*0.3 - {elapsed}/{duration}*{areaheight}*0.035 + 4.999" height="{areaheight}*0.035 - 0.5" color="{fill}" />
+        </area>
+    </detailheader>
+    <tab name="{tr(description)}" x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.4912 - 0.5" width="{areawidth}*0.8514 - 0.5" height="{areaheight}*0.3916 - 0.5" layer="6" scrollheight="{areaheight}/5">
+        <drawtextbox x="0" y="0" width="100%" font="{regular}" fontsize="{areaheight}*0.062 - 0.5" color="{label}" text="{description}" />
+    </tab>
+    <tab condition="{hasreruns}" name="{tr(reruns)}" x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.4912 - 0.5" width="{areawidth}*0.8514 - 0.5" height="{areaheight}*0.3916 - 0.5" layer="6" scrollheight="{areaheight}/5">
+        <loop name="reruns" orientation="vertical" x="0" y="0" width="{areawidth} - 0.5" columnwidth="{areawidth} - 0.5" rowheight="{areaheight}*0.16 - 0.5">
+            <drawimage condition="{reruns[channellogoexists]} ++ {showlistlogos}" imagetype="channellogo" path="{reruns[channelid]}" x="0" y="{rowheight}*0.15" width="{rowheight}*1.4" height="{rowheight}*0.65" />
+            <drawtext condition="not{reruns[channellogoexists]}" x="0" y="{rowheight}*0.25" width="{rowheight}*1.4" font="{semibold}" fontsize="{rowheight}*0.3" color="{label2}" text="{reruns[channelname]}" />
+            <drawtext x="{rowheight}*1.75" y="{rowheight}*0.1" font="{medium}" fontsize="{rowheight}*0.34" color="{label2}" text="{reruns[day]} {reruns[date]}  {reruns[start]}" />
+            <drawtext x="{rowheight}*5.2" y="{rowheight}*0.08" width="0 + {columnwidth} - {rowheight}*5.2" font="{semibold}" fontsize="{rowheight}*0.36" color="{label}" text="{reruns[title]}" />
+            <drawtext x="{rowheight}*5.2" y="{rowheight}*0.52" width="0 + {columnwidth} - {rowheight}*5.2" font="{italic}" fontsize="{rowheight}*0.3" color="{label2}" text="{reruns[shorttext]}" />
+        </loop>
+    </tab>
+    <tab condition="{ismovie}" name="{tr(movie)}" x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.4912 - 0.5" width="{areawidth}*0.8514 - 0.5" height="{areaheight}*0.3916 - 0.5" layer="6" scrollheight="{areaheight}/5">
+        <drawtextbox name="info" x="0" y="0" width="100%" font="{regular}" fontsize="{areaheight}*0.056 - 0.5" color="{label}" text="{tr(originaltitle)}: {movieoriginalTitle}&#10;|{tr(genre)}: {moviegenres}&#10;|{tr(release)}: {moviereleasedate}&#10;|{tr(runtime)}: {movieruntime} {tr(min)}&#10;|{tr(rating)}: {movievoteaverage}&#10;|&#10;{movieoverview}" />
+        <loop name="actors" orientation="vertical" x="0" y="0 + {posy(info)} + {height(info)} + {areaheight}*0.04" width="{areawidth} - 0.5" columnwidth="{areawidth} - 0.5" rowheight="{areaheight}*0.085 - 0.5">
+            <drawtext name="an" x="0" font="{medium}" fontsize="{rowheight}*0.62" color="{label}" text="{actors[name]}" />
+            <drawtext x="{columnwidth}*0.45" width="{columnwidth}*0.55" font="{italic}" fontsize="{rowheight}*0.62" color="{label2}" text="{actors[role]}" />
+        </loop>
+    </tab>
+    <tab condition="{isseries}" name="{tr(series)}" x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.4912 - 0.5" width="{areawidth}*0.8514 - 0.5" height="{areaheight}*0.3916 - 0.5" layer="6" scrollheight="{areaheight}/5">
+        <drawtextbox name="info" x="0" y="0" width="100%" font="{regular}" fontsize="{areaheight}*0.056 - 0.5" color="{label}" text="{seriesname}&#10;|{tr(episode)}: {episodetitle}&#10;|{tr(season)}: {episodeseason}&#10;|{tr(episode)} Nr.: {episodenumber}&#10;|{tr(firstaired)}: {episodefirstaired}&#10;|{tr(network)}: {seriesnetwork}&#10;|{tr(genre)}: {seriesgenre}&#10;|&#10;{episodeoverview}&#10;|&#10;{seriesoverview}" />
+        <loop name="actors" orientation="vertical" x="0" y="0 + {posy(info)} + {height(info)} + {areaheight}*0.04" width="{areawidth} - 0.5" columnwidth="{areawidth} - 0.5" rowheight="{areaheight}*0.085 - 0.5">
+            <drawtext name="an" x="0" font="{medium}" fontsize="{rowheight}*0.62" color="{label}" text="{actors[name]}" />
+            <drawtext x="{columnwidth}*0.45" width="{columnwidth}*0.55" font="{italic}" fontsize="{rowheight}*0.62" color="{label2}" text="{actors[role]}" />
+        </loop>
+    </tab>
+    <tablabels>
+        <area x="{areawidth}*0.0698 - 0.5" y="{areaheight}*0.434 - 0.5" width="72%" height="{areaheight}*0.044 - 0.5" layer="6">
+            <loop name="tabs" orientation="horizontal" x="0" y="0">
+                <drawellipse condition="{tabs[current]}" x="0" y="0" width="{areaheight}/2 - 0.5" height="{areaheight} - 0.5" color="{focus}" quadrant="7" />
+                <drawellipse condition="{tabs[current]}" x="0 + 0 + {width(label)} - {areaheight}/2 + 0.999" y="0" width="{areaheight}/2 - 0.5" height="{areaheight} - 0.5" color="{focus}" quadrant="5" />
+                <drawrectangle condition="{tabs[current]}" x="0 + {areaheight}/2 - 2 - 0.5" y="0" width="0 + {width(label)} - {areaheight} + 4.999" height="{areaheight} - 0.5" color="{focus}" />
+                <drawtext condition="{tabs[current]}" name="label" x="0" valign="center" font="{medium}" fontsize="56%" color="{focuslabel}" text="    {tabs[title]}    " />
+                <drawtext condition="not{tabs[current]}" name="label" x="0" valign="center" font="{medium}" fontsize="56%" color="{label2}" text="    {tabs[title]}    " />
+            </loop>
+        </area>
+    </tablabels>
+    <scrollbar>
+        <area condition="lt({height},1000)" x="{areawidth}*0.9302 - 0.5" y="{areaheight}*0.4912 - 0.5" width="{areawidth}*0.0036 - 0.5" height="{areaheight}*0.3916 - 0.5" layer="6">
+            <drawellipse x="0" y="0" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="6" />
+            <drawellipse x="0" y="0 + {areaheight} - {areawidth}/2 + 0.999 - 0.5" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="8" />
+            <drawrectangle x="0" y="0 + {areawidth}/2 - 2 - 0.5" width="{areawidth} - 0.5" height="{areaheight} - {areawidth} + 4.999 - 0.5" color="{track}" />
+            <drawellipse x="0" y="{offset}/1000*{areaheight}" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="6" />
+            <drawellipse x="0" y="0 + {offset}/1000*{areaheight} + {height}/1000*{areaheight} - {areawidth}/2 + 0.999" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="8" />
+            <drawrectangle x="0" y="0 + {offset}/1000*{areaheight} + {areawidth}/2 - 2" width="{areawidth} - 0.5" height="0 + {height}/1000*{areaheight} - {areawidth} + 4.999" color="{label2}" />
+        </area>
+    </scrollbar>
+</menudetailedepg>

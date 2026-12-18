@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE setup SYSTEM "../../dtd/setup.dtd">
+
+<setup>
+    <menu>
+        <parameter type="separator" name="sep1" displaytext="{tr(st_sep1)}"/>
+        <parameter type="separator" name="sep2" displaytext="{tr(st_sep2)}"/>
+        <parameter type="bool" name="showposter" displaytext="{tr(st_showposter)}">1</parameter>
+        <parameter type="bool" name="showsignal" displaytext="{tr(st_showsignal)}">0</parameter>
+        <parameter type="bool" name="showpauseinfo" displaytext="{tr(st_showpauseinfo)}">1</parameter>
+        <parameter type="separator" name="sep3" displaytext="{tr(st_sep3)}"/>
+        <parameter type="bool" name="showmainicons" displaytext="{tr(st_showmainicons)}">1</parameter>
+        <parameter type="bool" name="showcurrent" displaytext="{tr(st_showcurrent)}">1</parameter>
+        <parameter type="bool" name="showtimers" displaytext="{tr(st_showtimers)}">1</parameter>
+        <parameter type="bool" name="showdisk" displaytext="{tr(st_showdisk)}">1</parameter>
+        <parameter type="bool" name="showsystem" displaytext="{tr(st_showsystem)}">1</parameter>
+        <parameter type="separator" name="sep4" displaytext="{tr(st_sep4)}"/>
+        <parameter type="bool" name="showlistlogos" displaytext="{tr(st_showlistlogos)}">1</parameter>
+        <parameter type="bool" name="showdetailposter" displaytext="{tr(st_showdetailposter)}">1</parameter>
+    </menu>
+    <translations>
+        <token name="tr(st_sep1)">
+            <trans lang="en_EN">General</trans>
+            <trans lang="de_DE">Allgemein</trans>
+        </token>
+        <token name="tr(st_sep2)">
+            <trans lang="en_EN">Channel info and playback</trans>
+            <trans lang="de_DE">Kanalinfo und Wiedergabe</trans>
+        </token>
+        <token name="tr(st_showposter)">
+            <trans lang="en_EN">Show poster/banner (scraper)</trans>
+            <trans lang="de_DE">Poster/Banner anzeigen (Scraper)</trans>
+        </token>
+        <token name="tr(st_showsignal)">
+            <trans lang="en_EN">Show signal strength</trans>
+            <trans lang="de_DE">Signalstärke anzeigen</trans>
+        </token>
+        <token name="tr(st_showpauseinfo)">
+            <trans lang="en_EN">Show info when paused</trans>
+            <trans lang="de_DE">Infos bei längerer Pause anzeigen</trans>
+        </token>
+        <token name="tr(st_sep3)">
+            <trans lang="en_EN">Main menu</trans>
+            <trans lang="de_DE">Hauptmenü</trans>
+        </token>
+        <token name="tr(st_showmainicons)">
+            <trans lang="en_EN">Icons in menus</trans>
+            <trans lang="de_DE">Symbole im Menü</trans>
+        </token>
+        <token name="tr(st_showcurrent)">
+            <trans lang="en_EN">Card &quot;Now playing&quot;</trans>
+            <trans lang="de_DE">Karte „Jetzt läuft“</trans>
+        </token>
+        <token name="tr(st_showtimers)">
+            <trans lang="en_EN">Card &quot;Timers&quot;</trans>
+            <trans lang="de_DE">Karte „Timer“</trans>
+        </token>
+        <token name="tr(st_showdisk)">
+            <trans lang="en_EN">Card &quot;Storage&quot;</trans>
+            <trans lang="de_DE">Karte „Speicher“</trans>
+        </token>
+        <token name="tr(st_showsystem)">
+            <trans lang="en_EN">Card &quot;System&quot;</trans>
+            <trans lang="de_DE">Karte „System“</trans>
+        </token>
+        <token name="tr(st_sep4)">
+            <trans lang="en_EN">Lists</trans>
+            <trans lang="de_DE">Listen</trans>
+        </token>
+        <token name="tr(st_showlistlogos)">
+            <trans lang="en_EN">Channel logos in lists</trans>
+            <trans lang="de_DE">Senderlogos in Listen</trans>
+        </token>
+        <token name="tr(st_showdetailposter)">
+            <trans lang="en_EN">Posters in detail views</trans>
+            <trans lang="de_DE">Poster in Detailansichten</trans>
+        </token>
+    </translations>
+</setup>

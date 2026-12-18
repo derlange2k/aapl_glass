@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24">
+<path d="M7 4.8v14.4L19 12z" stroke="none" fill="#{sdcol(icon)}" fill-opacity="{sdopac(icon)}"/>
+<path d="M7 4.8v14.4L19 12z" fill="none" stroke="#{sdcol(icon)}" stroke-opacity="{sdopac(icon)}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

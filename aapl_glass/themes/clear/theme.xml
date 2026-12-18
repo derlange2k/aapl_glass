@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE globals SYSTEM "../../../../dtd/globals.dtd">
+
+<globals>
+    <colors>
+        <color name="glass">70141519</color>
+        <color name="card">17FFFFFF</color>
+        <color name="focus">38FFFFFF</color>
+        <color name="logotile">29FFFFFF</color>
+        <color name="tred">A6E0352B</color>
+        <color name="tgreen">A628A745</color>
+        <color name="tyellow">A6D6A800</color>
+        <color name="tblue">A60A6CDB</color>
+        <color name="rimhi">BFFFFFFF</color>
+        <color name="rimside">70FFFFFF</color>
+        <color name="rim">38FFFFFF</color>
+        <color name="separator">33FFFFFF</color>
+        <color name="badge">33FFFFFF</color>
+        <color name="track">40FFFFFF</color>
+        <color name="label">FFFFFFFF</color>
+        <color name="label2">FFDADADF</color>
+        <color name="label3">FFA8A8AE</color>
+        <color name="accent">FF0A84FF</color>
+        <color name="red">FFFF453A</color>
+        <color name="green">FF30D158</color>
+        <color name="orange">FFFF9F0A</color>
+        <color name="yellow">FFFFD60A</color>
+        <color name="blue">FF0A84FF</color>
+        <color name="white">FFFFFFFF</color>
+        <color name="focuslabel">FFFFFFFF</color>
+        <color name="focuslabel2">FFE5E5EA</color>
+        <color name="fill">FFFFFFFF</color>
+        <color name="icon">FFFFFFFF</color>
+        <color name="iconfocus">FFFFFFFF</color>
+    </colors>
+    <variables>
+    </variables>
+    <translations>
+    </translations>
+    <fonts>
+    </fonts>
+</globals>

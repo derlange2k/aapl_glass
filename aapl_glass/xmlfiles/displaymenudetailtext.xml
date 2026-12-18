@@ -1,0 +1,5 @@
+<menudetailedtext x="0" y="0" width="100%" height="100%">
+    <tab name="text" x="{areawidth}*0.0608 - 0.5" y="{areaheight}*0.2008 - 0.5" width="{areawidth}*0.8604 - 0.5" height="{areaheight}*0.6776 - 0.5" layer="6" scrollheight="{areaheight}/5">
+        <drawtextbox x="0" y="0" width="100%" font="{regular}" fontsize="{areaheight}*0.045 - 0.5" color="{label}" text="{text}" />
+    </tab>
+</menudetailedtext>

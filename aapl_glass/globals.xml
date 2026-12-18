@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE globals SYSTEM "../../dtd/globals.dtd">
+
+<globals>
+    <colors>
+        <color name="clrTransparent">00000000</color>
+        <color name="glass">B81C1D22</color>
+        <color name="card">1FFFFFFF</color>
+        <color name="focus">3DFFFFFF</color>
+        <color name="logotile">29FFFFFF</color>
+        <color name="tred">A6E0352B</color>
+        <color name="tgreen">A628A745</color>
+        <color name="tyellow">A6D6A800</color>
+        <color name="tblue">A60A6CDB</color>
+        <color name="rimhi">A6FFFFFF</color>
+        <color name="rimside">59FFFFFF</color>
+        <color name="rim">2EFFFFFF</color>
+        <color name="separator">33FFFFFF</color>
+        <color name="badge">33FFFFFF</color>
+        <color name="track">40FFFFFF</color>
+        <color name="label">FFFFFFFF</color>
+        <color name="label2">FFC2C2C8</color>
+        <color name="label3">FF8E8E95</color>
+        <color name="accent">FF0A84FF</color>
+        <color name="red">FFFF453A</color>
+        <color name="green">FF30D158</color>
+        <color name="orange">FFFF9F0A</color>
+        <color name="yellow">FFFFD60A</color>
+        <color name="blue">FF0A84FF</color>
+        <color name="white">FFFFFFFF</color>
+        <color name="focuslabel">FFFFFFFF</color>
+        <color name="focuslabel2">FFE5E5EA</color>
+        <color name="fill">FFFFFFFF</color>
+        <color name="icon">FFFFFFFF</color>
+        <color name="iconfocus">FFFFFFFF</color>
+    </colors>
+    <variables>
+    </variables>
+    <translations>
+        <token name="tr(next)">
+            <trans lang="en_EN">Next</trans>
+            <trans lang="de_DE">Danach</trans>
+        </token>
+        <token name="tr(min)">
+            <trans lang="en_EN">min</trans>
+            <trans lang="de_DE">Min.</trans>
+        </token>
+        <token name="tr(nowplaying)">
+            <trans lang="en_EN">Now Playing</trans>
+            <trans lang="de_DE">Jetzt läuft</trans>
+        </token>
+        <token name="tr(playback)">
+            <trans lang="en_EN">Playback</trans>
+            <trans lang="de_DE">Wiedergabe</trans>
+        </token>
+        <token name="tr(timers)">
+            <trans lang="en_EN">Timers</trans>
+            <trans lang="de_DE">Timer</trans>
+        </token>
+        <token name="tr(notimers)">
+            <trans lang="en_EN">No upcoming timers</trans>
+            <trans lang="de_DE">Keine anstehenden Timer</trans>
+        </token>
+        <token name="tr(conflicts)">
+            <trans lang="en_EN">Conflicts</trans>
+            <trans lang="de_DE">Konflikte</trans>
+        </token>
+        <token name="tr(storage)">
+            <trans lang="en_EN">Storage</trans>
+            <trans lang="de_DE">Speicher</trans>
+        </token>
+        <token name="tr(free)">
+            <trans lang="en_EN">free</trans>
+            <trans lang="de_DE">frei</trans>
+        </token>
+        <token name="tr(used)">
+            <trans lang="en_EN">used</trans>
+            <trans lang="de_DE">belegt</trans>
+        </token>
+        <token name="tr(system)">
+            <trans lang="en_EN">System</trans>
+            <trans lang="de_DE">System</trans>
+        </token>
+        <token name="tr(load)">
+            <trans lang="en_EN">Load</trans>
+            <trans lang="de_DE">Auslastung</trans>
+        </token>
+        <token name="tr(loadlow)">
+            <trans lang="en_EN">low</trans>
+            <trans lang="de_DE">gering</trans>
+        </token>
+        <token name="tr(loadmid)">
+            <trans lang="en_EN">medium</trans>
+            <trans lang="de_DE">mittel</trans>
+        </token>
+        <token name="tr(loadhigh)">
+            <trans lang="en_EN">high</trans>
+            <trans lang="de_DE">hoch</trans>
+        </token>
+        <token name="tr(ends)">
+            <trans lang="en_EN">Ends</trans>
+            <trans lang="de_DE">Ende</trans>
+        </token>
+        <token name="tr(jumpto)">
+            <trans lang="en_EN">Jump to</trans>
+            <trans lang="de_DE">Springen zu</trans>
+        </token>
+        <token name="tr(live)">
+            <trans lang="en_EN">LIVE</trans>
+            <trans lang="de_DE">LIVE</trans>
+        </token>
+        <token name="tr(timeshift)">
+            <trans lang="en_EN">Timeshift</trans>
+            <trans lang="de_DE">Zeitversetzt</trans>
+        </token>
+        <token name="tr(description)">
+            <trans lang="en_EN">Description</trans>
+            <trans lang="de_DE">Beschreibung</trans>
+        </token>
+        <token name="tr(reruns)">
+            <trans lang="en_EN">Reruns</trans>
+            <trans lang="de_DE">Wiederholungen</trans>
+        </token>
+        <token name="tr(movie)">
+            <trans lang="en_EN">Movie</trans>
+            <trans lang="de_DE">Film</trans>
+        </token>
+        <token name="tr(series)">
+            <trans lang="en_EN">Series</trans>
+            <trans lang="de_DE">Serie</trans>
+        </token>
+        <token name="tr(technical)">
+            <trans lang="en_EN">Technical</trans>
+            <trans lang="de_DE">Technik</trans>
+        </token>
+        <token name="tr(recordings)">
+            <trans lang="en_EN">recordings</trans>
+            <trans lang="de_DE">Aufnahmen</trans>
+        </token>
+        <token name="tr(new)">
+            <trans lang="en_EN">new</trans>
+            <trans lang="de_DE">neu</trans>
+        </token>
+        <token name="tr(channel)">
+            <trans lang="en_EN">Channel</trans>
+            <trans lang="de_DE">Sender</trans>
+        </token>
+        <token name="tr(size)">
+            <trans lang="en_EN">Size</trans>
+            <trans lang="de_DE">Größe</trans>
+        </token>
+        <token name="tr(length)">
+            <trans lang="en_EN">Length</trans>
+            <trans lang="de_DE">Länge</trans>
+        </token>
+        <token name="tr(bitrate)">
+            <trans lang="en_EN">Bitrate</trans>
+            <trans lang="de_DE">Bitrate</trans>
+        </token>
+        <token name="tr(format)">
+            <trans lang="en_EN">Format</trans>
+            <trans lang="de_DE">Format</trans>
+        </token>
+        <token name="tr(errors)">
+            <trans lang="en_EN">Errors</trans>
+            <trans lang="de_DE">Fehler</trans>
+        </token>
+        <token name="tr(searchtimer)">
+            <trans lang="en_EN">Search timer</trans>
+            <trans lang="de_DE">Suchtimer</trans>
+        </token>
+        <token name="tr(recorded)">
+            <trans lang="en_EN">Recorded</trans>
+            <trans lang="de_DE">Aufgenommen</trans>
+        </token>
+        <token name="tr(originaltitle)">
+            <trans lang="en_EN">Original title</trans>
+            <trans lang="de_DE">Originaltitel</trans>
+        </token>
+        <token name="tr(genre)">
+            <trans lang="en_EN">Genre</trans>
+            <trans lang="de_DE">Genre</trans>
+        </token>
+        <token name="tr(release)">
+            <trans lang="en_EN">Release</trans>
+            <trans lang="de_DE">Erschienen</trans>
+        </token>
+        <token name="tr(runtime)">
+            <trans lang="en_EN">Runtime</trans>
+            <trans lang="de_DE">Laufzeit</trans>
+        </token>
+        <token name="tr(rating)">
+            <trans lang="en_EN">Rating</trans>
+            <trans lang="de_DE">Bewertung</trans>
+        </token>
+        <token name="tr(season)">
+            <trans lang="en_EN">Season</trans>
+            <trans lang="de_DE">Staffel</trans>
+        </token>
+        <token name="tr(episode)">
+            <trans lang="en_EN">Episode</trans>
+            <trans lang="de_DE">Folge</trans>
+        </token>
+        <token name="tr(firstaired)">
+            <trans lang="en_EN">First aired</trans>
+            <trans lang="de_DE">Erstausstrahlung</trans>
+        </token>
+        <token name="tr(network)">
+            <trans lang="en_EN">Network</trans>
+            <trans lang="de_DE">Sender</trans>
+        </token>
+        <token name="tr(cast)">
+            <trans lang="en_EN">Cast</trans>
+            <trans lang="de_DE">Besetzung</trans>
+        </token>
+        <token name="tr(nexton)">
+            <trans lang="en_EN">Coming up</trans>
+            <trans lang="de_DE">Als Nächstes</trans>
+        </token>
+        <token name="tr(source)">
+            <trans lang="en_EN">Source</trans>
+            <trans lang="de_DE">Empfang</trans>
+        </token>
+        <token name="tr(transponder)">
+            <trans lang="en_EN">Transponder</trans>
+            <trans lang="de_DE">Transponder</trans>
+        </token>
+        <token name="tr(inactive)">
+            <trans lang="en_EN">inactive</trans>
+            <trans lang="de_DE">inaktiv</trans>
+        </token>
+        <token name="tr(recordingnow)">
+            <trans lang="en_EN">Recording</trans>
+            <trans lang="de_DE">Nimmt auf</trans>
+        </token>
+        <token name="tr(remaining)">
+            <trans lang="en_EN">remaining</trans>
+            <trans lang="de_DE">verbleibend</trans>
+        </token>
+    </translations>
+    <fonts>
+        <font name="light">Inter:Light</font>
+        <font name="regular">Inter:Regular</font>
+        <font name="italic">Inter:Italic</font>
+        <font name="medium">Inter:Medium</font>
+        <font name="semibold">Inter:SemiBold</font>
+        <font name="bold">Inter:Bold</font>
+    </fonts>
+</globals>

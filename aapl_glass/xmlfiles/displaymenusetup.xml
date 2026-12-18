@@ -1,0 +1,77 @@
+<menusetup x="0" y="0" width="100%" height="100%">
+    <menuitems x="0" y="{areaheight}*0.2008 - 0.5" orientation="vertical" width="100%" height="{areaheight}*0.6776 - 0.5" align="top" numlistelements="13">
+        <listelement>
+            <area condition="{current} ++ not{separator}" x="{areawidth}*0.0608 - 0.5" width="{areawidth}*0.6084 - 0.5" layer="3">
+                <drawrectangle x="0 + {areaheight}*0.3 - 1 - 0.5" y="3" width="{areawidth} - 2*{areaheight}*0.3 + 2.999 - 0.5" height="{areaheight} - 6 - 0.5" color="{focus}" />
+                <drawrectangle x="0" y="3 + {areaheight}*0.3 - 1 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight} - 6 - 2*{areaheight}*0.3 + 2.999 - 0.5" color="{focus}" />
+                <drawrectangle x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3 + {areaheight}*0.3 - 1 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight} - 6 - 2*{areaheight}*0.3 + 2.999 - 0.5" color="{focus}" />
+                <drawellipse x="0" y="3" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{focus}" quadrant="2" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{focus}" quadrant="1" />
+                <drawellipse x="0" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{focus}" quadrant="3" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{focus}" quadrant="4" />
+            </area>
+            <area condition="{current} ++ not{separator}" x="{areawidth}*0.0608 - 0.5" width="{areawidth}*0.6084 - 0.5" layer="4">
+                <drawrectangle x="0 + {areaheight}*0.3 - 1 - 0.5" y="3" width="{areawidth} - 2*{areaheight}*0.3 + 2.999 - 0.5" height="2" color="{rimhi}" />
+                <drawrectangle x="0 + {areaheight}*0.3 - 1 - 0.5" y="3 + {areaheight} - 6 - 2 - 0.5" width="{areawidth} - 2*{areaheight}*0.3 + 2.999 - 0.5" height="2" color="{rim}" />
+                <drawrectangle x="0" y="3 + {areaheight}*0.3 - 1 - 0.5" width="2" height="{areaheight} - 6 - 2*{areaheight}*0.3 + 2.999 - 0.5" color="{rimside}" />
+                <drawrectangle x="0 + {areawidth} - 2 - 0.5" y="3 + {areaheight}*0.3 - 1 - 0.5" width="2" height="{areaheight} - 6 - 2*{areaheight}*0.3 + 2.999 - 0.5" color="{rimside}" />
+                <drawellipse x="0" y="3" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{rimhi}" quadrant="2" />
+                <drawellipse x="0 + 2 - 0.5" y="3 + 2 - 0.5" width="{areaheight}*0.3 - 2 - 0.5" height="{areaheight}*0.3 - 2 - 0.5" color="{clrTransparent}" quadrant="2" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{rimhi}" quadrant="1" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3 + 2 - 0.5" width="{areaheight}*0.3 - 2 - 0.5" height="{areaheight}*0.3 - 2 - 0.5" color="{clrTransparent}" quadrant="1" />
+                <drawellipse x="0" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{rim}" quadrant="3" />
+                <drawellipse x="0 + 2 - 0.5" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 2 - 0.5" height="{areaheight}*0.3 - 2 - 0.5" color="{clrTransparent}" quadrant="3" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 0.5" height="{areaheight}*0.3 - 0.5" color="{rim}" quadrant="4" />
+                <drawellipse x="0 + {areawidth} - {areaheight}*0.3 + 0.999 - 0.5" y="3 + {areaheight} - 6 - {areaheight}*0.3 + 0.999 - 0.5" width="{areaheight}*0.3 - 2 - 0.5" height="{areaheight}*0.3 - 2 - 0.5" color="{clrTransparent}" quadrant="4" />
+            </area>
+            <area x="{areawidth}*0.0608 - 0.5" width="{areawidth}*0.6084 - 0.5" layer="6">
+                <drawtext condition="{separator}" x="{areaheight}*0.4 - 0.5" y="{areaheight}*0.36 - 0.5" width="{areawidth} - {areaheight}*0.4*2 - 0.5" font="{semibold}" fontsize="40%" color="{label3}" text="{label}" />
+                <drawimage condition="not{current} ++ {showmainicons} ++ not{separator}" imagetype="menuicon" path="{icon}" x="{areaheight}*0.4 - 0.5" valign="center" width="{areaheight}*0.46 - 0.5" height="{areaheight}*0.46 - 0.5" />
+                <drawimage condition="{current} ++ {showmainicons} ++ not{separator}" imagetype="menuicon" path="{icon}_focus" x="{areaheight}*0.4 - 0.5" valign="center" width="{areaheight}*0.46 - 0.5" height="{areaheight}*0.46 - 0.5" />
+                <drawtext condition="not{current} ++ not{separator}" x="0 + {showmainicons}*{areaheight}*1.0 + {areaheight}*0.4" valign="center" width="0 + {areawidth} - {showmainicons}*{areaheight}*1.0 + {areaheight}*0.4 - {areaheight}*0.8" font="{regular}" fontsize="57%" color="{label}" text="{label}" />
+                <drawtext condition="{current} ++ not{separator}" x="0 + {showmainicons}*{areaheight}*1.0 + {areaheight}*0.4" valign="center" width="0 + {areawidth} - {showmainicons}*{areaheight}*1.0 + {areaheight}*0.4 - {areaheight}*0.8" font="{regular}" fontsize="57%" color="{focuslabel}" text="{label}" />
+                <drawtext condition="not{current} ++ not{separator}" x="{areawidth} - {areaheight}*0.6 - 0.5" valign="center" font="{medium}" fontsize="64%" color="{label3}" text="›" />
+                <drawtext condition="{current} ++ not{separator}" x="{areawidth} - {areaheight}*0.6 - 0.5" valign="center" font="{medium}" fontsize="64%" color="{focuslabel2}" text="›" />
+            </area>
+        </listelement>
+        <currentelement delay="100">
+            <area x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="3">
+                <drawrectangle x="0 + {areawidth}*0.045 - 1 - 0.5" y="0" width="{areawidth} - 2*{areawidth}*0.045 + 2.999 - 0.5" height="{areaheight} - 0.5" color="{card}" />
+                <drawrectangle x="0" y="0 + {areawidth}*0.045 - 1 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areaheight} - 2*{areawidth}*0.045 + 2.999 - 0.5" color="{card}" />
+                <drawrectangle x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areawidth}*0.045 - 1 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areaheight} - 2*{areawidth}*0.045 + 2.999 - 0.5" color="{card}" />
+                <drawellipse x="0" y="0" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{card}" quadrant="2" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{card}" quadrant="1" />
+                <drawellipse x="0" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{card}" quadrant="3" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{card}" quadrant="4" />
+            </area>
+            <area x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="4">
+                <drawrectangle x="0 + {areawidth}*0.045 - 1 - 0.5" y="0" width="{areawidth} - 2*{areawidth}*0.045 + 2.999 - 0.5" height="2" color="{rimhi}" />
+                <drawrectangle x="0 + {areawidth}*0.045 - 1 - 0.5" y="0 + {areaheight} - 2 - 0.5" width="{areawidth} - 2*{areawidth}*0.045 + 2.999 - 0.5" height="2" color="{rim}" />
+                <drawrectangle x="0" y="0 + {areawidth}*0.045 - 1 - 0.5" width="2" height="{areaheight} - 2*{areawidth}*0.045 + 2.999 - 0.5" color="{rimside}" />
+                <drawrectangle x="0 + {areawidth} - 2 - 0.5" y="0 + {areawidth}*0.045 - 1 - 0.5" width="2" height="{areaheight} - 2*{areawidth}*0.045 + 2.999 - 0.5" color="{rimside}" />
+                <drawellipse x="0" y="0" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{rimhi}" quadrant="2" />
+                <drawellipse x="0 + 2 - 0.5" y="0 + 2 - 0.5" width="{areawidth}*0.045 - 2 - 0.5" height="{areawidth}*0.045 - 2 - 0.5" color="{clrTransparent}" quadrant="2" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{rimhi}" quadrant="1" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + 2 - 0.5" width="{areawidth}*0.045 - 2 - 0.5" height="{areawidth}*0.045 - 2 - 0.5" color="{clrTransparent}" quadrant="1" />
+                <drawellipse x="0" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{rim}" quadrant="3" />
+                <drawellipse x="0 + 2 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 2 - 0.5" height="{areawidth}*0.045 - 2 - 0.5" color="{clrTransparent}" quadrant="3" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{rim}" quadrant="4" />
+                <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 2 - 0.5" height="{areawidth}*0.045 - 2 - 0.5" color="{clrTransparent}" quadrant="4" />
+            </area>
+            <area x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="6">
+                <drawimage condition="{showmainicons}" imagetype="menuicon" path="{icon}" x="{areawidth}*0.34 - 0.5" y="{areaheight}*0.24 - 0.5" width="{areawidth}*0.32 - 0.5" height="{areawidth}*0.32 - 0.5" />
+                <drawtext y="{areaheight}*0.62 - 0.5" align="center" width="{areawidth} - 0.5" font="{semibold}" fontsize="{areaheight}*0.05 - 0.5" color="{label}" text="{label}" />
+            </area>
+        </currentelement>
+    </menuitems>
+    <scrollbar>
+        <area condition="lt({height},1000)" x="{areawidth}*0.6791 - 0.5" y="{areaheight}*0.2008 - 0.5" width="{areawidth}*0.0036 - 0.5" height="{areaheight}*0.6776 - 0.5" layer="6">
+            <drawellipse x="0" y="0" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="6" />
+            <drawellipse x="0" y="0 + {areaheight} - {areawidth}/2 + 0.999 - 0.5" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="8" />
+            <drawrectangle x="0" y="0 + {areawidth}/2 - 2 - 0.5" width="{areawidth} - 0.5" height="{areaheight} - {areawidth} + 4.999 - 0.5" color="{track}" />
+            <drawellipse x="0" y="{offset}/1000*{areaheight}" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="6" />
+            <drawellipse x="0" y="0 + {offset}/1000*{areaheight} + {height}/1000*{areaheight} - {areawidth}/2 + 0.999" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="8" />
+            <drawrectangle x="0" y="0 + {offset}/1000*{areaheight} + {areawidth}/2 - 2" width="{areawidth} - 0.5" height="0 + {height}/1000*{areaheight} - {areawidth} + 4.999" color="{label2}" />
+        </area>
+    </scrollbar>
+</menusetup>

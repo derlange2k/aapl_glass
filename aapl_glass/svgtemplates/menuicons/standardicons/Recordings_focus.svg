@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24">
+<rect x="2.5" y="4" width="19" height="16" rx="3.2" fill="none" stroke="#{sdcol(iconfocus)}" stroke-opacity="{sdopac(iconfocus)}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 9v6l5.2-3z" stroke="none" fill="#{sdcol(iconfocus)}" fill-opacity="{sdopac(iconfocus)}"/>
+<path d="M10 9v6l5.2-3z" fill="none" stroke="#{sdcol(iconfocus)}" stroke-opacity="{sdopac(iconfocus)}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

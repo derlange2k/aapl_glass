@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE displayvolume SYSTEM "../../../dtd/displayvolume.dtd">
+
+<displayvolume x="0" y="0" width="100%" height="100%">
+    <background>
+        <area x="33%" y="81%" width="34%" height="8%" layer="1">
+            <drawrectangle x="0 + {areaheight}/2 - 1 - 0.5" y="0" width="{areawidth} - 2*{areaheight}/2 + 2.999 - 0.5" height="{areaheight} - 0.5" color="{glass}" />
+            <drawrectangle x="0" y="0 + {areaheight}/2 - 1 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight} - 2*{areaheight}/2 + 2.999 - 0.5" color="{glass}" />
+            <drawrectangle x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0 + {areaheight}/2 - 1 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight} - 2*{areaheight}/2 + 2.999 - 0.5" color="{glass}" />
+            <drawellipse x="0" y="0" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{glass}" quadrant="2" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{glass}" quadrant="1" />
+            <drawellipse x="0" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{glass}" quadrant="3" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{glass}" quadrant="4" />
+        </area>
+        <area x="33%" y="81%" width="34%" height="8%" layer="2">
+            <drawrectangle x="0 + {areaheight}/2 - 1 - 0.5" y="0" width="{areawidth} - 2*{areaheight}/2 + 2.999 - 0.5" height="2" color="{rimhi}" />
+            <drawrectangle x="0 + {areaheight}/2 - 1 - 0.5" y="0 + {areaheight} - 2 - 0.5" width="{areawidth} - 2*{areaheight}/2 + 2.999 - 0.5" height="2" color="{rim}" />
+            <drawrectangle x="0" y="0 + {areaheight}/2 - 1 - 0.5" width="2" height="{areaheight} - 2*{areaheight}/2 + 2.999 - 0.5" color="{rimside}" />
+            <drawrectangle x="0 + {areawidth} - 2 - 0.5" y="0 + {areaheight}/2 - 1 - 0.5" width="2" height="{areaheight} - 2*{areaheight}/2 + 2.999 - 0.5" color="{rimside}" />
+            <drawellipse x="0" y="0" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{rimhi}" quadrant="2" />
+            <drawellipse x="0 + 2 - 0.5" y="0 + 2 - 0.5" width="{areaheight}/2 - 2 - 0.5" height="{areaheight}/2 - 2 - 0.5" color="{clrTransparent}" quadrant="2" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{rimhi}" quadrant="1" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0 + 2 - 0.5" width="{areaheight}/2 - 2 - 0.5" height="{areaheight}/2 - 2 - 0.5" color="{clrTransparent}" quadrant="1" />
+            <drawellipse x="0" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{rim}" quadrant="3" />
+            <drawellipse x="0 + 2 - 0.5" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 2 - 0.5" height="{areaheight}/2 - 2 - 0.5" color="{clrTransparent}" quadrant="3" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 0.5" height="{areaheight}/2 - 0.5" color="{rim}" quadrant="4" />
+            <drawellipse x="0 + {areawidth} - {areaheight}/2 + 0.999 - 0.5" y="0 + {areaheight} - {areaheight}/2 + 0.999 - 0.5" width="{areaheight}/2 - 2 - 0.5" height="{areaheight}/2 - 2 - 0.5" color="{clrTransparent}" quadrant="4" />
+        </area>
+    </background>
+    <volume>
+        <area x="33%" y="81%" width="34%" height="8%" layer="3">
+            <drawimage condition="not{mute}" imagetype="icon" path="ico_volume" x="{areaheight}*0.4 - 0.5" valign="center" width="{areaheight}*0.5 - 0.5" height="{areaheight}*0.5 - 0.5" />
+            <drawimage condition="{mute}" imagetype="icon" path="ico_mute" x="{areaheight}*0.4 - 0.5" valign="center" width="{areaheight}*0.5 - 0.5" height="{areaheight}*0.5 - 0.5" />
+        </area>
+        <area x="33%" y="81%" width="34%" height="8%" layer="4">
+            <drawellipse x="{areaheight}*1.3 - 0.5" y="{areaheight}*0.44 - 0.5" width="{areaheight}*0.12/2 - 0.5" height="{areaheight}*0.12 - 0.5" color="{track}" quadrant="7" />
+            <drawellipse x="{areaheight}*1.3 + {areawidth} - {areaheight}*3.0 - {areaheight}*0.12/2 + 0.999 - 0.5" y="{areaheight}*0.44 - 0.5" width="{areaheight}*0.12/2 - 0.5" height="{areaheight}*0.12 - 0.5" color="{track}" quadrant="5" />
+            <drawrectangle x="{areaheight}*1.3 + {areaheight}*0.12/2 - 2 - 0.5" y="{areaheight}*0.44 - 0.5" width="{areawidth} - {areaheight}*3.0 - {areaheight}*0.12 + 4.999 - 0.5" height="{areaheight}*0.12 - 0.5" color="{track}" />
+            <drawellipse condition="not{mute} ++ gt({volpercent},2)" x="{areaheight}*1.3 - 0.5" y="{areaheight}*0.44 - 0.5" width="{areaheight}*0.12/2 - 0.5" height="{areaheight}*0.12 - 0.5" color="{fill}" quadrant="7" />
+            <drawellipse condition="not{mute} ++ gt({volpercent},2)" x="0 + {areaheight}*1.3 + {volume}/{maxvolume}*{areawidth} - {volume}/{maxvolume}*{areaheight}*3.0 - {volume}/{maxvolume}*{areaheight}*0.12 + {areaheight}*0.12/2 + 0.999" y="{areaheight}*0.44 - 0.5" width="{areaheight}*0.12/2 - 0.5" height="{areaheight}*0.12 - 0.5" color="{fill}" quadrant="5" />
+            <drawrectangle condition="not{mute} ++ gt({volpercent},2)" x="{areaheight}*1.3 + {areaheight}*0.12/2 - 2 - 0.5" y="{areaheight}*0.44 - 0.5" width="0 + {volume}/{maxvolume}*{areawidth} - {volume}/{maxvolume}*{areaheight}*3.0 - {volume}/{maxvolume}*{areaheight}*0.12 + 4.999" height="{areaheight}*0.12 - 0.5" color="{fill}" />
+            <drawtext name="p" x="0 + {areawidth} - {width(p)} - {areaheight}*0.5" valign="center" font="{semibold}" fontsize="40%" color="{label}" text="{volpercent}" />
+        </area>
+    </volume>
+</displayvolume>
