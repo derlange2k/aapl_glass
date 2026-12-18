@@ -57,7 +57,7 @@ Die Themen entsprechen dem neuen Liquid-Glass-Regler in iOS 27 (Klar ↔ Getönt
 
 | Ansicht | Inhalt |
 |---|---|
-| Kanalinfo | wie reufer; rechts eine Spalte mit umrandeten Kürzeln (REC, TXT, CA für verschlüsselt, Dolby, 16:9, HD/UHD/SD), Kanalgruppen, optional Poster und Signalstärke; keine Kanalliste beim Zifferneingeben |
+| Kanalinfo | wie reufer; rechts eine Spalte mit umrandeten Kürzeln (REC, TXT, Dolby, 16:9, HD/UHD/SD), links neben dem untersten ein Schloss für verschlüsselte Sender, Kanalgruppen, optional Poster und Signalstärke; keine Kanalliste beim Zifferneingeben |
 | Lautstärke | Glas-Kapsel mit Lautsprecher-Symbol, Balken und Prozentwert |
 | Meldungen | Glas-Kapsel mit farbigem Punkt je nach Art (Info, Warnung, Fehler) |
 | Tonspuren | Glas-Panel links, Liste von unten aufgebaut |
