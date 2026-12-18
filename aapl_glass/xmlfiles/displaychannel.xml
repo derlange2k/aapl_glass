@@ -81,7 +81,7 @@
             <drawellipse x="0 + {areawidth}*0.62 - {areaheight}*0.36/2 + 0.999 - 0.5" y="{areaheight}*0.32 - 0.5" width="{areaheight}*0.36/2 - 0.5" height="{areaheight}*0.36 - 0.5" color="{track}" quadrant="5" />
             <drawrectangle x="0 + {areaheight}*0.36/2 - 2 - 0.5" y="{areaheight}*0.32 - 0.5" width="{areawidth}*0.62 - {areaheight}*0.36 + 4.999 - 0.5" height="{areaheight}*0.36 - 0.5" color="{track}" />
             <drawellipse condition="gt({elapsed},0)" x="0" y="{areaheight}*0.32 - 0.5" width="{areaheight}*0.36/2 - 0.5" height="{areaheight}*0.36 - 0.5" color="{fill}" quadrant="7" />
-            <drawellipse condition="gt({elapsed},0)" x="0 + 0 + {elapsed}/{duration}*{areawidth}*0.62 - {elapsed}/{duration}*{areaheight}*0.36 + {areaheight}*0.36/2 + 0.999" y="{areaheight}*0.32 - 0.5" width="{areaheight}*0.36/2 - 0.5" height="{areaheight}*0.36 - 0.5" color="{fill}" quadrant="5" />
+            <drawellipse condition="gt({elapsed},0)" x="0 + 0 + {elapsed}/{duration}*{areawidth}*0.62 - {elapsed}/{duration}*{areaheight}*0.36 + {areaheight}*0.36*0.5 + 0.999" y="{areaheight}*0.32 - 0.5" width="{areaheight}*0.36/2 - 0.5" height="{areaheight}*0.36 - 0.5" color="{fill}" quadrant="5" />
             <drawrectangle condition="gt({elapsed},0)" x="0 + {areaheight}*0.36/2 - 2 - 0.5" y="{areaheight}*0.32 - 0.5" width="0 + {elapsed}/{duration}*{areawidth}*0.62 - {elapsed}/{duration}*{areaheight}*0.36 + 4.999" height="{areaheight}*0.36 - 0.5" color="{fill}" />
             <drawtext name="rem" x="{areawidth}*0.68 - 0.5" valign="center" font="{italic}" fontsize="62%" color="{label2}" text="{currentremaining}'" />
         </area>

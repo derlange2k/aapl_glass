@@ -38,8 +38,8 @@
                 <drawtext condition="{separator}" x="{areaheight}*0.4 - 0.5" y="{areaheight}*0.36 - 0.5" width="{areawidth} - {areaheight}*0.4*2 - 0.5" font="{semibold}" fontsize="40%" color="{label3}" text="{name}" />
                 <drawtext condition="not{current} ++ not{separator}" name="nn" x="{areaheight}*0.4 - 0.5" valign="center" font="{medium}" fontsize="52%" color="{label2}" text="{number}" />
                 <drawtext condition="{current} ++ not{separator}" name="nf" x="{areaheight}*0.4 - 0.5" valign="center" font="{medium}" fontsize="52%" color="{focuslabel2}" text="{number}" />
-                <drawtext condition="not{current} ++ not{separator}" x="{areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" valign="center" width="{areawidth}*0.5 - {areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" font="{regular}" fontsize="57%" color="{label}" text="{name}" />
-                <drawtext condition="{current} ++ not{separator}" x="{areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" valign="center" width="{areawidth}*0.5 - {areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" font="{regular}" fontsize="57%" color="{focuslabel}" text="{name}" />
+                <drawtext condition="not{current} ++ not{separator}" x="{areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" valign="center" width="{areawidth}*0.5 - {areaheight}*0.4 - {areaheight}*1.5 - {areaheight}*1.55 - 0.5" font="{regular}" fontsize="57%" color="{label}" text="{name}" />
+                <drawtext condition="{current} ++ not{separator}" x="{areaheight}*0.4 + {areaheight}*1.5 + {areaheight}*1.55 - 0.5" valign="center" width="{areawidth}*0.5 - {areaheight}*0.4 - {areaheight}*1.5 - {areaheight}*1.55 - 0.5" font="{regular}" fontsize="57%" color="{focuslabel}" text="{name}" />
                 <drawtext condition="not{current} ++ not{separator}" x="{areawidth}*0.52 - 0.5" valign="center" width="{areawidth}*0.45 - 0.5" font="{regular}" fontsize="50%" color="{label2}" text="{presenteventtitle}" />
                 <drawtext condition="{current} ++ not{separator}" x="{areawidth}*0.52 - 0.5" valign="center" width="{areawidth}*0.45 - 0.5" font="{regular}" fontsize="50%" color="{focuslabel2}" text="{presenteventtitle}" />
             </area>
@@ -86,7 +86,7 @@
                 <drawellipse condition="gt({presenteventduration},0)" x="{areawidth}*0.06 + {areawidth}*0.88 - {areaheight}*0.009/2 + 0.999 - 0.5" y="{areaheight}*0.39 - 0.5" width="{areaheight}*0.009/2 - 0.5" height="{areaheight}*0.009 - 0.5" color="{track}" quadrant="5" />
                 <drawrectangle condition="gt({presenteventduration},0)" x="{areawidth}*0.06 + {areaheight}*0.009/2 - 2 - 0.5" y="{areaheight}*0.39 - 0.5" width="{areawidth}*0.88 - {areaheight}*0.009 + 4.999 - 0.5" height="{areaheight}*0.009 - 0.5" color="{track}" />
                 <drawellipse condition="gt({presenteventduration},0) ++ gt({presenteventelapsed},0)" x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.39 - 0.5" width="{areaheight}*0.009/2 - 0.5" height="{areaheight}*0.009 - 0.5" color="{fill}" quadrant="7" />
-                <drawellipse condition="gt({presenteventduration},0) ++ gt({presenteventelapsed},0)" x="0 + {areawidth}*0.06 + {presenteventelapsed}/{presenteventduration}*{areawidth}*0.88 - {presenteventelapsed}/{presenteventduration}*{areaheight}*0.009 + {areaheight}*0.009/2 + 0.999" y="{areaheight}*0.39 - 0.5" width="{areaheight}*0.009/2 - 0.5" height="{areaheight}*0.009 - 0.5" color="{fill}" quadrant="5" />
+                <drawellipse condition="gt({presenteventduration},0) ++ gt({presenteventelapsed},0)" x="0 + {areawidth}*0.06 + {presenteventelapsed}/{presenteventduration}*{areawidth}*0.88 - {presenteventelapsed}/{presenteventduration}*{areaheight}*0.009 + {areaheight}*0.009*0.5 + 0.999" y="{areaheight}*0.39 - 0.5" width="{areaheight}*0.009/2 - 0.5" height="{areaheight}*0.009 - 0.5" color="{fill}" quadrant="5" />
                 <drawrectangle condition="gt({presenteventduration},0) ++ gt({presenteventelapsed},0)" x="{areawidth}*0.06 + {areaheight}*0.009/2 - 2 - 0.5" y="{areaheight}*0.39 - 0.5" width="0 + {presenteventelapsed}/{presenteventduration}*{areawidth}*0.88 - {presenteventelapsed}/{presenteventduration}*{areaheight}*0.009 + 4.999" height="{areaheight}*0.009 - 0.5" color="{fill}" />
                 <drawtextbox x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.415 - 0.5" width="{areawidth}*0.88 - 0.5" maxlines="2" font="{italic}" fontsize="{areaheight}*0.029 - 0.5" color="{label2}" text="{presenteventshorttext}" />
                 <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.52 - 0.5" font="{semibold}" fontsize="{areaheight}*0.027 - 0.5" color="{label3}" text="{tr(nexton)}" />
@@ -103,9 +103,9 @@
             <drawellipse x="0" y="0" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="6" />
             <drawellipse x="0" y="0 + {areaheight} - {areawidth}/2 + 0.999 - 0.5" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{track}" quadrant="8" />
             <drawrectangle x="0" y="0 + {areawidth}/2 - 2 - 0.5" width="{areawidth} - 0.5" height="{areaheight} - {areawidth} + 4.999 - 0.5" color="{track}" />
-            <drawellipse x="0" y="{offset}/1000*{areaheight}" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="6" />
-            <drawellipse x="0" y="0 + {offset}/1000*{areaheight} + {height}/1000*{areaheight} - {areawidth}/2 + 0.999" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="8" />
-            <drawrectangle x="0" y="0 + {offset}/1000*{areaheight} + {areawidth}/2 - 2" width="{areawidth} - 0.5" height="0 + {height}/1000*{areaheight} - {areawidth} + 4.999" color="{label2}" />
+            <drawellipse x="0" y="{offset}*0.001*{areaheight}" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="6" />
+            <drawellipse x="0" y="0 + {offset}*0.001*{areaheight} + {height}*0.001*{areaheight} - {areawidth}*0.5 + 0.999" width="{areawidth} - 0.5" height="{areawidth}/2 - 0.5" color="{label2}" quadrant="8" />
+            <drawrectangle x="0" y="0 + {offset}*0.001*{areaheight} + {areawidth}*0.5 - 2" width="{areawidth} - 0.5" height="0 + {height}*0.001*{areaheight} - {areawidth} + 4.999" color="{label2}" />
         </area>
     </scrollbar>
 </menuchannels>
