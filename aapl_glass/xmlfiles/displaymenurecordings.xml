@@ -1,5 +1,5 @@
 <menurecordings x="0" y="0" width="100%" height="100%">
-    <menuitems x="0" y="{areaheight}*0.2008 - 0.5" orientation="vertical" width="100%" height="{areaheight}*0.6776 - 0.5" align="top" numlistelements="10">
+    <menuitems x="0" y="{areaheight}*0.2008 - 0.5" orientation="vertical" width="100%" height="{areaheight}*0.6776 - 0.5" align="top" numlistelements="8">
         <listelement>
             <area condition="{current}" x="{areawidth}*0.0608 - 0.5" width="{areawidth}*0.6084 - 0.5" layer="3">
                 <drawrectangle x="0 + {areaheight}*0.3 - 1 - 0.5" y="3" width="{areawidth} - 2*{areaheight}*0.3 + 2.999 - 0.5" height="{areaheight} - 6 - 0.5" color="{focus}" />
@@ -79,17 +79,27 @@
                 <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 0.5" height="{areawidth}*0.045 - 0.5" color="{rim}" quadrant="4" />
                 <drawellipse x="0 + {areawidth} - {areawidth}*0.045 + 0.999 - 0.5" y="0 + {areaheight} - {areawidth}*0.045 + 0.999 - 0.5" width="{areawidth}*0.045 - 2 - 0.5" height="{areawidth}*0.045 - 2 - 0.5" color="{clrTransparent}" quadrant="4" />
             </area>
+            <area x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="5">
+                <drawrectangle condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 + {areaheight}*0.075*0.2 - 1 - 0.5" y="{areaheight}*0.035 - 0.5" width="{areawidth}*0.28 - 2*{areaheight}*0.075*0.2 + 2.999 - 0.5" height="{areaheight}*0.075 - 0.5" color="{logotile}" />
+                <drawrectangle condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.035 + {areaheight}*0.075*0.2 - 1 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075 - 2*{areaheight}*0.075*0.2 + 2.999 - 0.5" color="{logotile}" />
+                <drawrectangle condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 + {areawidth}*0.28 - {areaheight}*0.075*0.2 + 0.999 - 0.5" y="{areaheight}*0.035 + {areaheight}*0.075*0.2 - 1 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075 - 2*{areaheight}*0.075*0.2 + 2.999 - 0.5" color="{logotile}" />
+                <drawellipse condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.035 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075*0.2 - 0.5" color="{logotile}" quadrant="2" />
+                <drawellipse condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 + {areawidth}*0.28 - {areaheight}*0.075*0.2 + 0.999 - 0.5" y="{areaheight}*0.035 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075*0.2 - 0.5" color="{logotile}" quadrant="1" />
+                <drawellipse condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.035 + {areaheight}*0.075 - {areaheight}*0.075*0.2 + 0.999 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075*0.2 - 0.5" color="{logotile}" quadrant="3" />
+                <drawellipse condition="isset{recchannelid} ++ not{folder}" x="{areawidth}*0.06 + {areawidth}*0.28 - {areaheight}*0.075*0.2 + 0.999 - 0.5" y="{areaheight}*0.035 + {areaheight}*0.075 - {areaheight}*0.075*0.2 + 0.999 - 0.5" width="{areaheight}*0.075*0.2 - 0.5" height="{areaheight}*0.075*0.2 - 0.5" color="{logotile}" quadrant="4" />
+            </area>
             <area condition="{folder}" x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="6">
                 <drawimage imagetype="icon" path="ico_folder" x="{areawidth}*0.34 - 0.5" y="{areaheight}*0.22 - 0.5" width="{areawidth}*0.32 - 0.5" height="{areawidth}*0.32 - 0.5" />
                 <drawtext y="{areaheight}*0.56 - 0.5" align="center" width="{areawidth}*0.88 - 0.5" font="{semibold}" fontsize="{areaheight}*0.044 - 0.5" color="{label}" text="{name}" />
                 <drawtext y="{areaheight}*0.63 - 0.5" align="center" font="{regular}" fontsize="{areaheight}*0.03 - 0.5" color="{label2}" text="{numrecordingsfolder} {tr(recordings)}  ·  {newrecordingsfolder} {tr(new)}" />
             </area>
             <area condition="not{folder}" x="{areawidth}*0.6962 - 0.5" y="0" width="{areawidth}*0.243 - 0.5" height="100%" layer="6">
-                <drawtextbox x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.045 - 0.5" width="{areawidth}*0.88 - 0.5" maxlines="2" font="{semibold}" fontsize="{areaheight}*0.044 - 0.5" color="{label}" text="{epgname}" />
-                <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.16 - 0.5" width="{areawidth}*0.88 - 0.5" font="{regular}" fontsize="{areaheight}*0.029 - 0.5" color="{label2}" text="{date}  ·  {time}  ·  {duration} {tr(min)}" />
-                <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.205 - 0.5" width="{areawidth}*0.88 - 0.5" font="{medium}" fontsize="{areaheight}*0.029 - 0.5" color="{label3}" text="{recchannelname}" />
-                <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.26 - 0.5" width="{areawidth}*0.88 - 0.5" font="{italic}" fontsize="{areaheight}*0.031 - 0.5" color="{label}" text="{shorttext}" />
-                <drawtextbox x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.32 - 0.5" width="{areawidth}*0.88 - 0.5" height="{areaheight}*0.64 - 0.5" font="{regular}" fontsize="{areaheight}*0.031 - 0.5" color="{label}" text="{description}" />
+                <drawimage condition="isset{recchannelid} ++ not{folder}" imagetype="channellogo" path="{recchannelid}" x="{areawidth}*0.06 + {areawidth}*0.28*0.07 - 0.5" y="{areaheight}*0.035 + {areaheight}*0.075*0.12 - 0.5" width="{areawidth}*0.28*0.86 - 0.5" height="{areaheight}*0.075*0.76 - 0.5" />
+                <drawtext condition="empty{recchannelid}" x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.055 - 0.5" width="{areawidth}*0.88 - 0.5" font="{medium}" fontsize="{areaheight}*0.03 - 0.5" color="{label2}" text="{recchannelname}" />
+                <drawtextbox x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.14 - 0.5" width="{areawidth}*0.88 - 0.5" maxlines="2" font="{semibold}" fontsize="{areaheight}*0.044 - 0.5" color="{label}" text="{epgname}" />
+                <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.255 - 0.5" width="{areawidth}*0.88 - 0.5" font="{regular}" fontsize="{areaheight}*0.029 - 0.5" color="{label2}" text="{date}  ·  {time}  ·  {duration} {tr(min)}" />
+                <drawtext x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.31 - 0.5" width="{areawidth}*0.88 - 0.5" font="{italic}" fontsize="{areaheight}*0.031 - 0.5" color="{label}" text="{shorttext}" />
+                <drawtextbox x="{areawidth}*0.06 - 0.5" y="{areaheight}*0.4 - 0.5" width="{areawidth}*0.88 - 0.5" height="{areaheight}*0.56 - 0.5" font="{regular}" fontsize="{areaheight}*0.031 - 0.5" color="{label}" text="{description}" />
             </area>
         </currentelement>
     </menuitems>

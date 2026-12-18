@@ -1,5 +1,5 @@
 <menutimers x="0" y="0" width="100%" height="100%">
-    <menuitems x="0" y="{areaheight}*0.2008 - 0.5" orientation="vertical" width="100%" height="{areaheight}*0.6776 - 0.5" align="top" numlistelements="10">
+    <menuitems x="0" y="{areaheight}*0.2008 - 0.5" orientation="vertical" width="100%" height="{areaheight}*0.6776 - 0.5" align="top" numlistelements="8">
         <listelement>
             <area condition="{current}" x="{areawidth}*0.0608 - 0.5" width="{areawidth}*0.6084 - 0.5" layer="3">
                 <drawrectangle x="0 + {areaheight}*0.3 - 1 - 0.5" y="3" width="{areawidth} - 2*{areaheight}*0.3 + 2.999 - 0.5" height="{areaheight} - 6 - 0.5" color="{focus}" />
