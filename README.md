@@ -12,14 +12,29 @@ Ausgelegt ist der Skin für **1920×1080**. Alle Größen sind relativ angegeben
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Hauptmenü](screenshots/hauptmenue.jpg) | ![Kanalinfo](screenshots/kanalinfo.jpg) |
-| Hauptmenü | Kanalinfo |
-| ![Programm – Jetzt](screenshots/programm_jetzt.jpg) | ![Kanäle](screenshots/kanaele.jpg) |
-| Programm – Jetzt | Kanäle |
-| ![Aufzeichnungen](screenshots/aufzeichnungen.jpg) | ![Einstellungen](screenshots/einstellungen.jpg) |
-| Aufzeichnungen | Einstellungen |
+**Hauptmenü**
+
+![Hauptmenü](screenshots/hauptmenue.jpg)
+
+**Kanalinfo**
+
+![Kanalinfo](screenshots/kanalinfo.jpg)
+
+**Programm – Jetzt**
+
+![Programm – Jetzt](screenshots/programm_jetzt.jpg)
+
+**Kanäle**
+
+![Kanäle](screenshots/kanaele.jpg)
+
+**Aufzeichnungen**
+
+![Aufzeichnungen](screenshots/aufzeichnungen.jpg)
+
+**Einstellungen**
+
+![Einstellungen](screenshots/einstellungen.jpg)
 
 ## Was von reufer übernommen ist
 
