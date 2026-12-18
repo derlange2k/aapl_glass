@@ -10,6 +10,17 @@ Ein Skin für das VDR-Plugin **skindesigner**:
 
 Ausgelegt ist der Skin für **1920×1080**. Alle Größen sind relativ angegeben, deshalb skaliert er frei auf andere Auflösungen. Auch Radien und Randstärken sind relativ, anders als die festen Pixelwerte im Original.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Hauptmenü](screenshots/hauptmenue.jpg) | ![Kanalinfo](screenshots/kanalinfo.jpg) |
+| Hauptmenü | Kanalinfo |
+| ![Programm – Jetzt](screenshots/programm_jetzt.jpg) | ![Kanäle](screenshots/kanaele.jpg) |
+| Programm – Jetzt | Kanäle |
+| ![Aufzeichnungen](screenshots/aufzeichnungen.jpg) | ![Einstellungen](screenshots/einstellungen.jpg) |
+| Aufzeichnungen | Einstellungen |
+
 ## Was von reufer übernommen ist
 
 - **Kanalinfo und Wiedergabe:**
